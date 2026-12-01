@@ -1,0 +1,106 @@
+{
+  "experiment": "controlled pattern-size scaling, k=4..7",
+  "seeds": [
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509
+  ],
+  "common_configuration": {
+    "graph_vertices": 844,
+    "background_vertices": 312,
+    "background_degree": 6,
+    "background_girth": 8,
+    "support_per_label_per_planted_vertex": 25,
+    "adaptive_trials": 24,
+    "alpha": 0.75,
+    "role_sample_exponent": 0.65,
+    "role_sample_multiplier": 3.0,
+    "min_role_coverage": 0.5,
+    "coverage_activation_threshold": 250
+  },
+  "summary_by_pattern_size": [
+    {
+      "pattern_size": 4,
+      "validation_graphs": 10,
+      "mean_recall": 1.0,
+      "minimum_recall": 1.0,
+      "mean_precision": 1.0,
+      "perfect_recall_graphs": 10,
+      "adaptive_faster_graphs": 0,
+      "mean_exact_runtime_seconds": 0.1858895558999393,
+      "mean_adaptive_runtime_seconds": 0.667112723299897,
+      "runtime_change_percent_adaptive_vs_exact": 258.87584973251035,
+      "mean_exact_candidates_examined": 687670,
+      "mean_adaptive_candidates_examined": 1774343,
+      "candidate_change_percent_adaptive_vs_exact": 158.02245262989513,
+      "candidate_domain_size_range": [
+        316,
+        316
+      ]
+    },
+    {
+      "pattern_size": 5,
+      "validation_graphs": 10,
+      "mean_recall": 1.0,
+      "minimum_recall": 1.0,
+      "mean_precision": 1.0,
+      "perfect_recall_graphs": 10,
+      "adaptive_faster_graphs": 0,
+      "mean_exact_runtime_seconds": 0.3879296731000522,
+      "mean_adaptive_runtime_seconds": 0.8951135131999308,
+      "runtime_change_percent_adaptive_vs_exact": 130.74118204127922,
+      "mean_exact_candidates_examined": 1472684,
+      "mean_adaptive_candidates_examined": 2384255.5,
+      "candidate_change_percent_adaptive_vs_exact": 61.8986489973409,
+      "candidate_domain_size_range": [
+        317,
+        317
+      ]
+    },
+    {
+      "pattern_size": 6,
+      "validation_graphs": 10,
+      "mean_recall": 1.0,
+      "minimum_recall": 1.0,
+      "mean_precision": 1.0,
+      "perfect_recall_graphs": 10,
+      "adaptive_faster_graphs": 0,
+      "mean_exact_runtime_seconds": 0.8008629467999981,
+      "mean_adaptive_runtime_seconds": 1.102295331800042,
+      "runtime_change_percent_adaptive_vs_exact": 37.63844815201838,
+      "mean_exact_candidates_examined": 3040816,
+      "mean_adaptive_candidates_examined": 2928922.6,
+      "candidate_change_percent_adaptive_vs_exact": -3.6797162340634904,
+      "candidate_domain_size_range": [
+        318,
+        318
+      ]
+    },
+    {
+      "pattern_size": 7,
+      "validation_graphs": 10,
+      "mean_recall": 1.0,
+      "minimum_recall": 1.0,
+      "mean_precision": 1.0,
+      "perfect_recall_graphs": 10,
+      "adaptive_faster_graphs": 10,
+      "mean_exact_runtime_seconds": 1.6185220047999338,
+      "mean_adaptive_runtime_seconds": 1.3051806359999774,
+      "runtime_change_percent_adaptive_vs_exact": -19.359722504278754,
+      "mean_exact_candidates_examined": 6176445,
+      "mean_adaptive_candidates_examined": 3515457.9,
+      "candidate_change_percent_adaptive_vs_exact": -43.08282677171091,
+      "candidate_domain_size_range": [
+        319,
+        319
+      ]
+    }
+  ]
+}
